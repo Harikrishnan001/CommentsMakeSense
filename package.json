@@ -5,7 +5,9 @@
   "scripts": {
     "sounds": "python3 scripts/make_sounds.py",
     "dev": "remotion studio src/index.js",
-    "render": "remotion render src/index.js Intro out/intro.mp4"
+    "render": "remotion render src/index.js Intro out/intro.mp4",
+    "render:linkedlist": "remotion render src/index.js LinkedList out/linked-list.mp4",
+    "docs:images": "node scripts/render_doc_images.mjs"
   },
   "dependencies": {
     "@remotion/cli": "^4.0.551",
