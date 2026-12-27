@@ -1,0 +1,17 @@
+{
+  "name": "comments-make-sense-intro",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "sounds": "python3 scripts/make_sounds.py",
+    "dev": "remotion studio src/index.js",
+    "render": "remotion render src/index.js Intro out/intro.mp4"
+  },
+  "dependencies": {
+    "@remotion/cli": "^4.0.551",
+    "@remotion/google-fonts": "^4.0.551",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "remotion": "^4.0.551"
+  }
+}
