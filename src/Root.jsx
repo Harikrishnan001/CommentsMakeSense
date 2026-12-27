@@ -3,6 +3,7 @@ import { Composition, Folder } from "remotion";
 import { Intro } from "./Intro";
 import { DURATION, FPS } from "./timing";
 import { LinkedList, LINKED_LIST_DURATION } from "./videos/LinkedList";
+import { Template, TEMPLATE_DURATION } from "./videos/Template";
 import { DOC_STILLS } from "./docs/stills";
 
 export const Root = () => (
@@ -23,6 +24,16 @@ export const Root = () => (
       width={1920}
       height={1080}
     />
+    <Folder name="templates">
+      <Composition
+        id="Template"
+        component={Template}
+        durationInFrames={TEMPLATE_DURATION}
+        fps={FPS}
+        width={1920}
+        height={1080}
+      />
+    </Folder>
     <Folder name="docs">
       {DOC_STILLS.map(([id, component, width, height]) => (
         <Composition
