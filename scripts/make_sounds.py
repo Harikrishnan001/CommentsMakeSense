@@ -40,8 +40,4 @@ for i, f in enumerate([180, 200, 165, 190], start=1):
 write("space.wav", key(110, 450, 38, length=0.16, gain=0.95))
 write("ctrl.wav", key(140, 600, 55, gain=0.8))
 
-# quiet room tone, 12 s
-n = SR * 12
-room = lowpass(rng.standard_normal(n), 0.02)
-write("room.wav", 0.5 * room / np.max(np.abs(room)))
 print("sounds written to", os.path.abspath(OUT))
